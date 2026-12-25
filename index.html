@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VA AIR COOLING — Book an Appointment</title>
+  <meta name="description" content="VA AIR COOLING provides air conditioner and air cooler installation, servicing, repair, and gas refill. Book an appointment online and send your request on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('va-air-cooling-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Subtle top AC louvre bar -->
+  <div class="louvre-strip" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="VA AIR COOLING Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <rect x="2.5" y="5" width="19" height="10" rx="2.5" stroke="currentColor" stroke-width="2"/>
+            <line x1="6" y1="11.5" x2="18" y2="11.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M7.5 18.5C8 19.6 8 20.6 7.5 21.5M12 18.5C12.5 19.6 12.5 20.6 12 21.5M16.5 18.5C17 19.6 17 20.6 16.5 21.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">VA AIR COOLING</span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle light or dark mode">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <a href="#booking" class="btn btn-accent header-cta">Book appointment</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero + Booking Form -->
+    <section class="hero" id="top">
+      <div class="hero-louvres" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Headline Column -->
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Air Conditioner &amp; Air Cooler Services
+          </span>
+
+          <h1 class="hero-title">Cool rooms, booked in a minute.</h1>
+
+          <p class="hero-subtitle">
+            Installation, servicing, repair, and gas refill for air conditioners and air coolers. Share your details and send your booking request directly on WhatsApp.
+          </p>
+
+          <!-- Decorative AC Louvre Vent Visual -->
+          <div class="vent-card" aria-hidden="true">
+            <div class="vent-header">
+              <span class="vent-brand">VA AIR COOLING</span>
+              <span class="vent-indicator"></span>
+            </div>
+            <div class="vent-slats">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="vent-airflow">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <ul class="hero-highlights">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>AC &amp; air cooler support</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Choose your preferred date &amp; time slot</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Instant summary ready for WhatsApp</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Booking Form Column -->
+        <div class="booking-card" id="booking">
+          <div class="booking-card-bar" aria-hidden="true"></div>
+
+          <!-- Form View -->
+          <div id="formView">
+            <div class="card-head">
+              <h2>Book an appointment</h2>
+              <p>Fill in your details below to prepare your WhatsApp booking request.</p>
+            </div>
+
+            <form id="bookingForm" novalidate>
+              <div class="form-grid">
+                <div class="field field-full">
+                  <label for="fullName">Name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="fullName" name="fullName" placeholder="Your full name" autocomplete="name" required>
+                  <span class="error-msg" id="errName" role="alert" hidden>Please enter your name.</span>
+                </div>
+
+                <div class="field field-full">
+                  <label for="mobileNumber">Mobile number <span class="req" aria-hidden="true">*</span></label>
+                  <input type="tel" id="mobileNumber" name="mobileNumber" placeholder="10 to 15 characters" autocomplete="tel" minlength="10" maxlength="15" required>
+                  <span class="field-hint">Enter 10 to 15 characters (digits, spaces, +, or -).</span>
+                  <span class="error-msg" id="errMobile" role="alert" hidden>Please enter a mobile number between 10 and 15 characters.</span>
+                </div>
+
+                <div class="field field-full">
+                  <label for="serviceSelect">Service <span class="req" aria-hidden="true">*</span></label>
+                  <select id="serviceSelect" name="service" required>
+                    <option value="AC servicing">AC servicing</option>
+                    <option value="AC repair">AC repair</option>
+                    <option value="AC installation">AC installation</option>
+                    <option value="Gas refill">Gas refill</option>
+                    <option value="Air cooler repair/service">Air cooler repair/service</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="bookingDate">Date <span class="req" aria-hidden="true">*</span></label>
+                  <input type="date" id="bookingDate" name="bookingDate" required>
+                  <span class="error-msg" id="errDate" role="alert" hidden>Please choose today or a later date.</span>
+                </div>
+
+                <div class="field">
+                  <label for="timeSlot">Time slot <span class="req" aria-hidden="true">*</span></label>
+                  <select id="timeSlot" name="timeSlot" required>
+                    <option value="9 am to 12 pm">9 am to 12 pm</option>
+                    <option value="12 pm to 3 pm">12 pm to 3 pm</option>
+                    <option value="3 pm to 6 pm">3 pm to 6 pm</option>
+                  </select>
+                </div>
+
+                <div class="field field-full">
+                  <label for="address">Address <span class="req" aria-hidden="true">*</span></label>
+                  <textarea id="address" name="address" rows="2" placeholder="House / flat number, street, area, landmark" autocomplete="street-address" required></textarea>
+                  <span class="error-msg" id="errAddress" role="alert" hidden>Please enter your address.</span>
+                </div>
+
+                <div class="field field-full">
+                  <label for="problemDesc">Problem description <span class="optional">(optional)</span></label>
+                  <textarea id="problemDesc" name="problemDesc" rows="2" placeholder="Describe the issue (e.g., not cooling, noise, leak)"></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg">
+                Review &amp; Book Appointment
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </button>
+            </form>
+          </div>
+
+          <!-- Summary View -->
+          <div id="summaryView" class="summary-view" hidden aria-live="polite">
+            <div class="summary-badge-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+
+            <h2>Appointment request ready</h2>
+            <p class="summary-notice">
+              Your appointment is confirmed only after VA AIR COOLING replies.
+            </p>
+
+            <dl class="summary-list" id="summaryDetails">
+              <!-- Populated dynamically -->
+            </dl>
+
+            <div class="summary-actions">
+              <a href="#" id="whatsappBtn" class="btn btn-whatsapp btn-block btn-lg" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                <span>Send on WhatsApp</span>
+              </a>
+
+              <div class="summary-secondary-row">
+                <button type="button" class="btn btn-secondary" id="editDetailsBtn">Edit details</button>
+                <button type="button" class="btn btn-ghost" id="newBookingBtn">New booking</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Services</span>
+          <h2>Air conditioner &amp; air cooler care</h2>
+          <p>Select a service below to pre-fill the booking form.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3>Servicing</h3>
+            <p>Routine cleaning and checkups for air conditioners and air coolers to keep airflow steady and clean.</p>
+            <button type="button" class="service-link" data-service="AC servicing">
+              <span>Book servicing</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3>Repair</h3>
+            <p>Troubleshooting and repairs for cooling issues, unusual noise, water leakage, or electrical faults.</p>
+            <button type="button" class="service-link" data-service="AC repair">
+              <span>Book repair</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="10" rx="2"/>
+                <line x1="6" y1="11.5" x2="18" y2="11.5"/>
+                <path d="M7 19h10"/>
+              </svg>
+            </div>
+            <h3>Installation</h3>
+            <p>Proper mounting, setup, and airflow testing for new or relocated air conditioners.</p>
+            <button type="button" class="service-link" data-service="AC installation">
+              <span>Book installation</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+              </svg>
+            </div>
+            <h3>Gas refill</h3>
+            <p>Refrigerant level check and gas refilling to help restore consistent cooling performance.</p>
+            <button type="button" class="service-link" data-service="Gas refill">
+              <span>Book gas refill</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+        </div>
+
+        <p class="cooler-note">
+          Need help with an air cooler?
+          <button type="button" class="inline-link" data-service="Air cooler repair/service">Select Air cooler repair/service →</button>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Louvre divider above footer -->
+  <div class="louvre-strip" aria-hidden="true"></div>
+
+  <!-- Simple Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">VA AIR COOLING</strong>
+        <p class="footer-desc">Air conditioner and air cooler installation, servicing, repair, and gas refill.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#booking">Book appointment</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
